@@ -1,0 +1,41 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class DataClassifier {
+public:
+    void classify(int marks) {
+        if (marks >= 90)
+            cout << "\nCategory: Excellent Student";
+        else if (marks >= 75)
+            cout << "\nCategory: Good Student";
+        else if (marks >= 50)
+            cout << "\nCategory: Average Student";
+        else
+            cout << "\nCategory: Needs Improvement";
+    }
+};
+
+int main() {
+    DataClassifier obj;
+    string name;
+    int marks;
+
+    cout << "==================================" << endl;
+    cout << "     DATA CLASSIFICATION AI       " << endl;
+    cout << "==================================" << endl;
+
+    cout << "\nEnter Student Name: ";
+    getline(cin, name);
+
+    cout << "Enter Marks (0-100): ";
+    cin >> marks;
+
+    cout << "\nStudent Name: " << name;
+    cout << "\nMarks: " << marks;
+
+    obj.classify(marks);
+
+    cout << "\n\nClassification Completed!";
+    return 0;
+}
